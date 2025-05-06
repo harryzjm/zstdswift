@@ -6,7 +6,7 @@ Pod::Spec.new do |s|
   s.homepage     = 'https://github.com/harryzjm/zstd'
   s.authors      = { 'hares' => 'https://github.com/harryzjm' }
   s.source       = { :git => 'https://github.com/harryzjm/zstd.git', :tag => s.version, :submodules => true }
-  s.swift_version = "5.0"
+  s.swift_version = "6.0"
 
   s.ios.deployment_target  = '13.0'
   # s.osx.deployment_target  = '14.0'
