@@ -1,6 +1,4 @@
-// swift-tools-version:5.0
-// The swift-tools-version declares the minimum version of Swift required to build this package.
-
+// swift-tools-version: 5.9
 import PackageDescription
 
 let package = Package(
@@ -13,7 +11,11 @@ let package = Package(
         .package(url: "https://github.com/facebook/zstd.git", .upToNextMajor(from: "1.5.6")),
     ],
     targets: [
-        .target(name: "ZstdSwift", path: "source")
+        .target(
+            name: "ZstdSwift",
+            dependencies: [.product(name: "libzstd", package: "zstd")],
+            path: "source"
+        )
     ],
     swiftLanguageVersions: [.v5],
     cLanguageStandard: .gnu11,
